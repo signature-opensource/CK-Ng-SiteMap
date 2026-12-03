@@ -5,7 +5,7 @@
   <ItemGroup>
     <PackageReference Include="CK.DB.HWorkspace.Page" Version="3.0.0-0.linux.1" />
     <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.linux.1" />
-    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.linux.0.ci.7" />
+    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="4.0.0-0.linux.0.ci.8" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CK.IO.Ng.SiteMap\CK.IO.Ng.SiteMap.csproj" />
