@@ -4,6 +4,6 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="CK.IO.Auth" Version="3.0.0-0.linux.1" />
-    <PackageReference Include="CK.Cris.TypeScript" Version="4.0.0-0.linux.0.ci.8" />
+    <PackageReference Include="CK.Cris.TypeScript" Version="4.0.0-0.linux.1" />
   </ItemGroup>
 </Project>
