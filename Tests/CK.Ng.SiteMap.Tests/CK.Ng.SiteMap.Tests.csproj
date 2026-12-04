@@ -12,7 +12,7 @@
     <PackageReference Include="CK.Testing.Engine.SqlServer" Version="37.0.0-0.uc.4.ci.112" />
     <PackageReference Include="CK.Testing.Engine.TypeScript" Version="4.0.0-0.uc.4.ci.121" />
     <PackageReference Include="CK.Testing.Engine.AppIdentity.AuthCenter" Version="4.0.0-0.uc.4.ci.150" />
-    <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0-0.uc.4.ci.257" />
+    <PackageReference Include="CK.Cris.AspNet.Engine" Version="3.0.0" />
     <PackageReference Include="CK.Ng.Cris.AspNet.Authentication.Basic" Version="3.0.0-0.uc.4.ci.257" />
     <!-- The actors and the Basic login provider of the AuthCenter. -->
     <PackageReference Include="CK.DB.User.UserPassword" Version="31.0.0-0.uc.4.ci.153" />
