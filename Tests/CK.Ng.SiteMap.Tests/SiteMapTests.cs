@@ -28,9 +28,8 @@ public class SiteMapTests
             "CK.DB.User.UserPassword",
             "CK.Ng.SiteMap"
             ] );
-        var tsConfig = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath );
-        Throw.DebugAssert( tsConfig.AspectConfiguration != null );
-        tsConfig.AspectConfiguration.IgnoreVersionsBound = true;
+        var ts = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath );
+        ts["IgnoreVersionsBound"] = true;
         var map = (await configuration.RunSuccessfullyAsync()).LoadMap();
 
         await using var server = await map.CreateRunningAuthCenterApplicationAsync();
