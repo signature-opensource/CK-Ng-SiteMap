@@ -28,7 +28,7 @@ public class SiteMapTests
             "CK.DB.User.UserPassword",
             "CK.Ng.SiteMap"
             ] );
-        var ts = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath );
+        var ts = configuration.FirstBinPath.EnsureTypeScriptConfigurationAspect( targetProjectPath ).EnsureCrisFrontier();
         ts["IgnoreVersionsBound"] = true;
         var map = (await configuration.RunSuccessfullyAsync()).LoadMap();
 
