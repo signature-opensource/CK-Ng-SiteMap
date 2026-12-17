@@ -7,7 +7,7 @@ namespace CK.IO.Ng.SiteMap;
 /// Models the web page component type.
 /// </summary>
 [TypeScriptType]
-public interface IWebPagePageComponentType : IPoco
+public partial interface IWebPagePageComponentType : IPoco
 {
     /// <summary>
     /// Gets or sets the component type identifier.
