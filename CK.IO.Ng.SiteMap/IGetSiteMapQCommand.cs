@@ -8,6 +8,6 @@ namespace CK.IO.Ng.SiteMap;
 /// Query command for <see cref="ISiteMap"/>.
 /// </summary>
 [TypeScriptType]
-public interface IGetSiteMapQCommand : ICommand<ISiteMap>, ICommandAuthNormal
+public partial interface IGetSiteMapQCommand : ICommand<ISiteMap>, ICommandAuthNormal
 {
 }

@@ -9,7 +9,7 @@ namespace CK.IO.Ng.SiteMap;
 /// that are accessible to the user.
 /// </summary>
 [TypeScriptType]
-public interface ISiteMap : IPoco
+public partial interface ISiteMap : IPoco
 {
     /// <summary>
     /// Gets or sets the preferred workspace's page of the user.

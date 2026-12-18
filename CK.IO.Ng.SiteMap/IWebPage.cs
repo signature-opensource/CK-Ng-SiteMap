@@ -7,7 +7,7 @@ namespace CK.IO.Ng.SiteMap;
 /// Minimal model for a web page.
 /// </summary>
 [TypeScriptType]
-public interface IWebPage : IPoco
+public partial interface IWebPage : IPoco
 {
     /// <summary>
     /// Gets or sets the page identifier.

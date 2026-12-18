@@ -7,7 +7,7 @@ namespace CK.IO.Ng.SiteMap;
 /// A point of view describes an aspect of the <see cref="ISiteMap.Pages"/>.
 /// </summary>
 [TypeScriptType]
-public interface IWebPagePointOfView : IPoco
+public partial interface IWebPagePointOfView : IPoco
 {
     /// <summary>
     /// Gets or sets the name of this point of view.
