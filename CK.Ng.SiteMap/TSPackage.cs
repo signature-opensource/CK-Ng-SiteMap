@@ -6,10 +6,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using CK.TS.Angular;
 
 namespace CK.Ng.SiteMap;
 
-[TypeScriptPackage]
+[NgPackage]
 [Requires<CK.Ng.Cris.AspNet.Authentication.NgCrisAuthenticationPackage>]
 public sealed class TSPackage : TypeScriptPackage
 {
