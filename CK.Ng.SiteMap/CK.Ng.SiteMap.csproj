@@ -3,9 +3,9 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.DB.HWorkspace.Page" Version="3.0.2-0.configurator.0.ci.10" />
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.0.ci.7" />
-    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="5.0.0-0.configurator.3.ci.46" />
+    <PackageReference Include="CK.DB.HWorkspace.Page" Version="3.0.2-0.configurator.0.ci.11" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.0.ci.8" />
+    <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="5.0.0-0.configurator.3.ci.49" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CK.IO.Ng.SiteMap\CK.IO.Ng.SiteMap.csproj" />
