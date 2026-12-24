@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="CK.DB.HWorkspace.Page" Version="3.0.2-0.configurator.1" />
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.1" />
     <PackageReference Include="CK.Ng.Cris.AspNet.Authentication" Version="5.0.0-0.configurator.5" />
   </ItemGroup>
   <ItemGroup>
